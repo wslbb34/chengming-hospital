@@ -3,7 +3,7 @@
 from pathlib import Path
 import sys, urllib.request, urllib.parse
 
-RAW = 'https://raw.githubusercontent.com/wslbb34/gybiomed-observer/c321dc5009d82e18558fceab8d63f7d50211d518/'
+RAW = 'https://raw.githubusercontent.com/wslbb34/gybiomed-observer/source-20261227/'
 
 def fetch_bytes(rel: str) -> bytes:
     url = RAW + urllib.parse.quote(rel, safe='/')
